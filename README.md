@@ -6,6 +6,11 @@
 
 Import ES modules without cache.
 
+> [!NOTE]
+> Node.js has landed a native API for clearing the module cache, [`module.clearCache()`](https://github.com/nodejs/node/pull/61767), covering both ESM and CommonJS. It is experimental (Stability 1.0 - Early development) and will be available in an upcoming release.
+>
+> Unlike this package, it only clears the specified module, not its dependencies.
+
 ## Features
 
 - Import ES modules without cache
